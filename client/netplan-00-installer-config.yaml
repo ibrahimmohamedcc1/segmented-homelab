@@ -1,0 +1,6 @@
+# /etc/netplan/00-installer-config.yaml (client)
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: true
