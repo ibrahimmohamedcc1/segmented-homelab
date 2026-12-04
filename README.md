@@ -1,6 +1,8 @@
 # Network+ Homelab
 
-A small segmented network built in VirtualBox on a Windows 11 laptop, as hands-on practice for CompTIA Network+ topics: DHCP, DNS, routing, NAT, and firewall policy.
+A small segmented network built in VirtualBox on a Windows 11 laptop, as hands-on practice for future projects
+
+topics: DHCP, DNS, routing, NAT, and firewall policy.
 
 ## Topology
 
